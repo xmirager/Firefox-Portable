@@ -19,6 +19,8 @@
 
 ## 仓库导航
 
+- [Firefox 路线图](https://whattrainisitnow.com/)：https://whattrainisitnow.com/`
+- [Releases 下载](https://github.com/xmirager/Firefox-Portable/releases/latest)：获取 `Firefox_<版本>.7z`
 - [Releases 下载](https://github.com/xmirager/Firefox-Portable/releases/latest)：获取 `Firefox_<版本>.7z`
 - [使用文档](./docs/usage.md)：目录结构、配置、校验与完整说明
 - [开发文档](./docs/development.md)：自动构建与本地复现
